@@ -14,17 +14,17 @@ export default function Footer() {
             <div className="kairo-footer-nav-section">
               <h3 className="kairo-footer-nav-title">Browse</h3>
               <ul className="kairo-footer-nav-list">
-                <li><Link to="/" className="kairo-footer-nav-link">Trending</Link></li>
-                <li><Link to="/" className="kairo-footer-nav-link">New Releases</Link></li>
-                <li><Link to="/" className="kairo-footer-nav-link">KAIRO Selects</Link></li>
+                <li><Link to="/browse" className="kairo-footer-nav-link">Browse All</Link></li>
+                <li><Link to="/discover" className="kairo-footer-nav-link">Discover</Link></li>
+                <li><Link to="/genres" className="kairo-footer-nav-link">Genres</Link></li>
               </ul>
             </div>
             
             <div className="kairo-footer-nav-section">
-              <h3 className="kairo-footer-nav-title">Discover</h3>
+              <h3 className="kairo-footer-nav-title">Personal</h3>
               <ul className="kairo-footer-nav-list">
-                <li><Link to="/" className="kairo-footer-nav-link">Genres</Link></li>
-                <li><Link to="/" className="kairo-footer-nav-link">My List</Link></li>
+                <li><Link to="/my-list" className="kairo-footer-nav-link">My List</Link></li>
+                <li><Link to="/search" className="kairo-footer-nav-link">Search</Link></li>
               </ul>
             </div>
             

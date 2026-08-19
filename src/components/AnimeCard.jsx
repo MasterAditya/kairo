@@ -20,6 +20,16 @@ export default function AnimeCard({
     if (onMyListToggle) onMyListToggle(anime.id)
   }
 
+  const getBadge = () => {
+    if (anime.status === 'coming-soon') return 'COMING SOON'
+    if (anime.isNew) return 'NEW'
+    if (anime.trending) return 'TRENDING'
+    if (anime.featured) return 'FEATURED'
+    return null
+  }
+
+  const badge = getBadge()
+
   return (
     <Link to={`/anime/${anime.slug}`} className="kairo-card" onClick={handlePlayClick}>
       <div className="kairo-card-image">
@@ -54,8 +64,8 @@ export default function AnimeCard({
             </svg>
           </button>
         )}
-        {anime.isNew && (
-          <div className="kairo-card-badge kairo-card-badge-new">NEW</div>
+        {badge && (
+          <div className="kairo-card-badge">{badge}</div>
         )}
         {anime.image ? (
           <img 
@@ -80,6 +90,8 @@ export default function AnimeCard({
           <span>{anime.genres[0]}</span>
           <span className="kairo-card-meta-separator" />
           <span>{anime.year}</span>
+          <span className="kairo-card-meta-separator" />
+          <span>{anime.episodes.length} {anime.episodes.length === 1 ? 'Episode' : 'Episodes'}</span>
         </div>
       </div>
     </Link>

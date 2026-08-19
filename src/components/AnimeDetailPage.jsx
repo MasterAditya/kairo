@@ -26,11 +26,7 @@ export default function AnimeDetailPage({ myList, setMyList, searchQuery, setSea
   if (!currentAnime) {
     return (
       <div className="kairo-page">
-        <Navbar 
-          searchQuery={searchQuery}
-          onSearchChange={setSearchQuery}
-          onMyListClick={() => {}}
-        />
+        <Navbar />
         <main className="kairo-shell">
           <div className="kairo-empty-state">
             <p className="kairo-empty-state-title">Story Not Found</p>
@@ -72,11 +68,7 @@ export default function AnimeDetailPage({ myList, setMyList, searchQuery, setSea
 
   return (
     <div className="kairo-page">
-      <Navbar 
-        searchQuery={searchQuery}
-        onSearchChange={setSearchQuery}
-        onMyListClick={() => navigate('/')}
-      />
+      <Navbar />
       <main>
         {/* Hero Section */}
         <section className="kairo-detail-hero">
